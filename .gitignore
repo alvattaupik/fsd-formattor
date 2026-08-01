@@ -1,0 +1,5 @@
+*.png
+__pycache__/
+*.tmp
+.DS_Store
+Output/
